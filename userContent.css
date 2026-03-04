@@ -1,0 +1,227 @@
+/*
+ * Omni Theme for Zen Browser — userContent.css
+ * Styles for about: pages (newtab, home, preferences)
+ */
+
+@media (prefers-color-scheme: dark) {
+  /* =============================================
+   * about:newtab / about:home
+   * ============================================= */
+
+  @-moz-document url("about:newtab"), url("about:home") {
+    body {
+      background-color: #191622 !important;
+      color: #E1E1E6 !important;
+    }
+
+    /* Top sites */
+    .top-site-outer .tile {
+      background-color: #44475a !important;
+      border: 1px solid #483C67 !important;
+    }
+
+    .top-site-outer .title span {
+      color: #E1E1E6 !important;
+    }
+
+    .top-site-outer:hover .tile {
+      border-color: #FF79C6 !important;
+    }
+
+    /* Search bar */
+    .search-wrapper input {
+      background-color: #000000 !important;
+      color: #E1E1E6 !important;
+      border: 1px solid #988BC7 !important;
+    }
+
+    .search-wrapper input:focus {
+      border-color: #67E480 !important;
+    }
+
+    .search-wrapper .search-button {
+      fill: #E1E1E6 !important;
+    }
+
+    /* Cards / sections */
+    .card-outer {
+      background-color: #44475a !important;
+      border: 1px solid #483C67 !important;
+    }
+
+    .card-outer:hover {
+      border-color: #FF79C6 !important;
+    }
+
+    .card-outer .card-title {
+      color: #E1E1E6 !important;
+    }
+
+    .card-outer .card-host-name {
+      color: #988BC7 !important;
+    }
+
+    /* Section titles */
+    .section-title span {
+      color: #E1E1E6 !important;
+    }
+
+    /* Context menu */
+    .context-menu {
+      background-color: #191622 !important;
+      border-color: #988BC7 !important;
+    }
+
+    .context-menu-item:hover {
+      background-color: #41414D !important;
+    }
+
+    /* Highlights */
+    a {
+      color: #FF79C6 !important;
+    }
+
+    a:hover {
+      color: #988BC7 !important;
+    }
+  }
+
+  /* =============================================
+   * about:preferences / about:settings
+   * ============================================= */
+
+  @-moz-document url-prefix("about:preferences") {
+    body,
+    #categories {
+      background-color: #191622 !important;
+      color: #E1E1E6 !important;
+    }
+
+    /* Main content area */
+    .main-content {
+      background-color: #191622 !important;
+      color: #E1E1E6 !important;
+    }
+
+    /* Category sidebar */
+    .category:hover {
+      background-color: #41414D !important;
+    }
+
+    .category[selected] {
+      background-color: #41414D !important;
+      color: #E1E1E6 !important;
+    }
+
+    .category .category-icon {
+      fill: #E1E1E6 !important;
+    }
+
+    .category[selected] .category-icon {
+      fill: #FF79C6 !important;
+    }
+
+    /* Groupboxes */
+    groupbox {
+      background-color: #44475a !important;
+      border: 1px solid #483C67 !important;
+      border-radius: 4px !important;
+    }
+
+    /* Input fields */
+    input,
+    textarea {
+      background-color: #000000 !important;
+      color: #E1E1E6 !important;
+      border: 1px solid #988BC7 !important;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #67E480 !important;
+    }
+
+    /* Buttons */
+    button {
+      background-color: #44475a !important;
+      color: #E1E1E6 !important;
+      border: 1px solid #483C67 !important;
+    }
+
+    button:hover {
+      background-color: #41414D !important;
+      border-color: #FF79C6 !important;
+    }
+
+    /* Checkboxes and radio buttons (accent) */
+    checkbox[checked],
+    radio[selected] {
+      --in-content-primary-button-background: #FF79C6 !important;
+    }
+
+    /* Links */
+    a,
+    .text-link {
+      color: #FF79C6 !important;
+    }
+
+    a:hover,
+    .text-link:hover {
+      color: #988BC7 !important;
+    }
+
+    /* Headers */
+    h1,
+    h2,
+    .header-name {
+      color: #E1E1E6 !important;
+    }
+
+    /* Description text */
+    description,
+    label {
+      color: #E1E1E6 !important;
+    }
+
+    /* Search box */
+    #searchInput {
+      background-color: #000000 !important;
+      color: #E1E1E6 !important;
+      border: 1px solid #988BC7 !important;
+    }
+
+    #searchInput:focus {
+      border-color: #67E480 !important;
+    }
+
+    /* Scrollbar */
+    * {
+      scrollbar-color: #483C67 #191622 !important;
+    }
+  }
+
+  /* =============================================
+   * about:addons
+   * ============================================= */
+
+  @-moz-document url-prefix("about:addons") {
+    body,
+    .main-heading,
+    .card {
+      background-color: #191622 !important;
+      color: #E1E1E6 !important;
+    }
+
+    .card {
+      border: 1px solid #483C67 !important;
+    }
+
+    .card:hover {
+      border-color: #FF79C6 !important;
+    }
+
+    a {
+      color: #FF79C6 !important;
+    }
+  }
+}

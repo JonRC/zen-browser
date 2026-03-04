@@ -1,0 +1,273 @@
+/*
+ * Omni Theme for Zen Browser
+ * https://github.com/getomni
+ *
+ * Color Palette:
+ *   Background:    #191622
+ *   Current Line:  #44475a
+ *   Selection:     #41414D
+ *   Foreground:    #E1E1E6
+ *   Comment:       #483C67
+ *   Cyan:          #78D1E1
+ *   Green:         #67E480
+ *   Orange:        #E89E64
+ *   Pink:          #FF79C6
+ *   Purple:        #988BC7
+ *   Red:           #E96379
+ *   Yellow:        #E7DE79
+ */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* =============================================
+     * Zen-specific variables
+     * ============================================= */
+    --zen-primary-color: #FF79C6 !important;
+    --zen-main-browser-background: #191622 !important;
+    --zen-dialog-background: #191622 !important;
+    --zen-urlbar-background: #000000 !important;
+    --zen-colors-primary: #FF79C6 !important;
+    --zen-colors-secondary: #988BC7 !important;
+    --zen-colors-tertiary: #67E480 !important;
+    --zen-colors-border: #483C67 !important;
+
+    /* =============================================
+     * Firefox Lightweight Theme (LWT) variables
+     * Mapped from official Omni Firefox manifest
+     * ============================================= */
+
+    /* Frame / accent */
+    --lwt-accent-color: #191622 !important;
+    --lwt-text-color: #E1E1E6 !important;
+
+    /* Sidebar */
+    --lwt-sidebar-background-color: #191622 !important;
+    --lwt-sidebar-text-color: #E1E1E6 !important;
+
+    /* Toolbar */
+    --toolbar-bgcolor: #191622 !important;
+    --toolbar-color: #E1E1E6 !important;
+    --toolbar-field-background-color: #000000 !important;
+    --toolbar-field-color: #E1E1E6 !important;
+    --toolbar-field-border-color: #988BC7 !important;
+    --toolbar-field-focus-background-color: #191622 !important;
+    --toolbar-field-focus-color: #E1E1E6 !important;
+    --toolbar-field-focus-border-color: #67E480 !important;
+    --toolbarbutton-icon-fill: #E1E1E6 !important;
+    --toolbarbutton-hover-background: rgba(65, 65, 77, 0.6) !important;
+    --toolbarbutton-active-background: #41414D !important;
+
+    /* Tabs */
+    --tab-selected-bgcolor: #41414D !important;
+    --tab-selected-textcolor: #E1E1E6 !important;
+    --tab-line-color: #67E480 !important;
+    --tab-loading-fill: #67E480 !important;
+    --lwt-tab-text: #E1E1E6 !important;
+
+    /* Popups / panels */
+    --arrowpanel-background: #191622 !important;
+    --arrowpanel-color: #E1E1E6 !important;
+    --arrowpanel-border-color: #988BC7 !important;
+    --panel-separator-color: #483C67 !important;
+
+    /* Newtab */
+    --newtab-background-color: #191622 !important;
+    --newtab-text-primary-color: #E1E1E6 !important;
+
+    /* Sidebar */
+    --sidebar-background-color: #191622 !important;
+    --sidebar-text-color: #E1E1E6 !important;
+    --sidebar-border-color: #67E480 !important;
+
+    /* Autocomplete / URL bar popup */
+    --urlbar-popup-url-color: #67E480 !important;
+    --urlbar-popup-action-color: #FF79C6 !important;
+
+    /* Selection highlight in popups */
+    --autocomplete-popup-highlight-background: #988BC7 !important;
+    --autocomplete-popup-highlight-color: #E1E1E6 !important;
+
+    /* Focus ring */
+    --focus-outline-color: #67E480 !important;
+
+    /* Attention icons */
+    --lwt-toolbarbutton-icon-fill-attention: #FF79C6 !important;
+  }
+
+  /* =============================================
+   * Zen sidebar and workspace
+   * ============================================= */
+
+  #zen-sidebar-web-panel,
+  #zen-sidebar-web-panel-wrapper {
+    background-color: #191622 !important;
+  }
+
+  .zen-sidebar-panel-header {
+    background-color: #191622 !important;
+    color: #E1E1E6 !important;
+  }
+
+  /* Workspace button */
+  #zen-workspaces-button {
+    background-color: #191622 !important;
+    color: #E1E1E6 !important;
+  }
+
+  #zen-workspaces-button:hover {
+    background-color: #41414D !important;
+  }
+
+  /* =============================================
+   * Tab bar
+   * ============================================= */
+
+  .tabbrowser-tab {
+    color: #E1E1E6 !important;
+  }
+
+  .tabbrowser-tab:hover > .tab-stack > .tab-background:not([selected="true"]) {
+    background-color: rgba(65, 65, 77, 0.4) !important;
+  }
+
+  .tabbrowser-tab[selected] > .tab-stack > .tab-background {
+    background-color: #41414D !important;
+  }
+
+  .tab-icon-overlay[pinned] {
+    fill: #FF79C6 !important;
+  }
+
+  /* Tab close button */
+  .tab-close-button:hover {
+    background-color: #E96379 !important;
+    color: #E1E1E6 !important;
+  }
+
+  /* =============================================
+   * URL bar
+   * ============================================= */
+
+  #urlbar-background {
+    background-color: #000000 !important;
+    border-color: #988BC7 !important;
+  }
+
+  #urlbar[focused] > #urlbar-background {
+    border-color: #67E480 !important;
+  }
+
+  #urlbar-input {
+    color: #E1E1E6 !important;
+  }
+
+  /* URL bar results */
+  .urlbarView-row:hover,
+  .urlbarView-row[selected] {
+    background-color: #41414D !important;
+  }
+
+  .urlbarView-url {
+    color: #67E480 !important;
+  }
+
+  .urlbarView-action {
+    color: #FF79C6 !important;
+  }
+
+  .urlbarView-title {
+    color: #E1E1E6 !important;
+  }
+
+  /* =============================================
+   * Findbar
+   * ============================================= */
+
+  findbar {
+    background-color: #191622 !important;
+    color: #E1E1E6 !important;
+    border-color: #483C67 !important;
+  }
+
+  findbar .findbar-textbox {
+    background-color: #000000 !important;
+    color: #E1E1E6 !important;
+    border-color: #988BC7 !important;
+  }
+
+  findbar .findbar-textbox:focus {
+    border-color: #67E480 !important;
+  }
+
+  /* =============================================
+   * Context menus / panels
+   * ============================================= */
+
+  menupopup {
+    --panel-background: #191622 !important;
+    --panel-color: #E1E1E6 !important;
+    --panel-border-color: #988BC7 !important;
+  }
+
+  menuitem:hover,
+  menu:hover {
+    background-color: #41414D !important;
+    color: #E1E1E6 !important;
+  }
+
+  menuseparator {
+    border-color: #483C67 !important;
+  }
+
+  /* =============================================
+   * Scrollbar
+   * ============================================= */
+
+  :root {
+    scrollbar-color: #483C67 #191622 !important;
+  }
+
+  /* =============================================
+   * Container identity colors (Omni palette)
+   * ============================================= */
+
+  .identity-color-blue {
+    --identity-tab-color: #78D1E1 !important;
+    --identity-icon-color: #78D1E1 !important;
+  }
+
+  .identity-color-turquoise {
+    --identity-tab-color: #78D1E1 !important;
+    --identity-icon-color: #78D1E1 !important;
+  }
+
+  .identity-color-green {
+    --identity-tab-color: #67E480 !important;
+    --identity-icon-color: #67E480 !important;
+  }
+
+  .identity-color-yellow {
+    --identity-tab-color: #E7DE79 !important;
+    --identity-icon-color: #E7DE79 !important;
+  }
+
+  .identity-color-orange {
+    --identity-tab-color: #E89E64 !important;
+    --identity-icon-color: #E89E64 !important;
+  }
+
+  .identity-color-red {
+    --identity-tab-color: #E96379 !important;
+    --identity-icon-color: #E96379 !important;
+  }
+
+  .identity-color-pink {
+    --identity-tab-color: #FF79C6 !important;
+    --identity-icon-color: #FF79C6 !important;
+  }
+
+  .identity-color-purple {
+    --identity-tab-color: #988BC7 !important;
+    --identity-icon-color: #988BC7 !important;
+  }
+}
